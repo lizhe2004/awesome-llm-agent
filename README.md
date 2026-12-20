@@ -462,6 +462,7 @@ everything about llm based agent
     - ForumEngine：论坛协作引擎，实现Agent间的链式思维碰撞与辩论
     - MindSpider：7x24小时不间断的AI爬虫系统，覆盖10+社交媒体平台
     - SentimentAnalysisModel：多种情感分析模型（BERT、GPT-2、Qwen等）
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 - [OmniThink](https://github.com/zjunlp/OmniThink) ![GitHub stars](https://img.shields.io/github/stars/zjunlp/OmniThink.svg?style=flat&label=Star)
   - https://mp.weixin.qq.com/s/6gKm49WMPB0Xx2IlCNtuxA
   - 浙大和阿里通义实验室开源的一个深度AI写作系统：OmniThink，它模拟人类学习和思考过程，实现了更深入的AI写作，解决了现在AI内容浅显、重复、非原创的问题
